@@ -2,7 +2,9 @@
 
 ## 板卡
 
-使用 Ti60F225 DemoBoard V4 和配套的 STM32F429 扩展板。扩展板通过板间连接器与 FPGA 通信。接线和电平以对应板卡版本的原理图及 [引脚文件](../fpga/ddr_demo_ti60.peri.xml) 为准。
+使用 Ti60F225 DemoBoard V4 和配套的 STM32F429 扩展板。扩展板通过板间连接器与 FPGA 通信。接线和电平请对照 [扩展板原理图（PDF）](SCH_Schematic1_2026-09-26.pdf) 和 [FPGA 引脚文件](../fpga/ddr_demo_ti60.peri.xml)。
+
+原理图第 1 页是 QTE 转接座、Micro SD、USB 接口和 LVDS 驱动电路，第 2 页是 STM32F429ZIT6 最小系统及引脚连接。
 
 | 接口 | 连接 |
 | --- | --- |

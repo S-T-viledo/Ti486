@@ -2,7 +2,7 @@
 
 在 **Ti60F225 DemoBoard V4** 上运行 ao486，搭配 STM32F429 扩展板、TF 硬盘镜像、USB 键鼠和 HDMI 显示器。已在实机启动 FreeDOS、Linux 2.2.20ext3 和 Windows 95b。
 
-[准备 TF 卡](artifacts/images/README.md) · [编译与接线](docs/build.md) · [文件校验](artifacts/SHA256SUMS) · [第三方来源](licenses/README.md)
+[扩展板原理图（PDF）](docs/SCH_Schematic1_2026-09-26.pdf) · [准备 TF 卡](artifacts/images/README.md) · [编译与接线](docs/build.md) · [文件校验](artifacts/SHA256SUMS) · [第三方来源](licenses/README.md)
 
 ## 选择一套系统
 

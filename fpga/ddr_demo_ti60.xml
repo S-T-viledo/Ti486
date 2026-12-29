@@ -1,0 +1,64 @@
+<efx:project xmlns:efx="http://www.efinixinc.com/enf_proj" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="ddr_demo_ti60" description="" sw_version="2026.1.132" xsi:schemaLocation="http://www.efinixinc.com/enf_proj enf_proj.xsd">
+  <efx:device_info><efx:family name="Titanium" /><efx:device name="Ti60F225" /><efx:timing_model name="I3" /></efx:device_info>
+  <efx:design_info def_veri_version="sv_09" def_vhdl_version="vhdl_2008" unified_flow="false" partition_interface_allowed_off_perimeter="true">
+    <efx:top_module name="ddr3_example_top" />
+    <efx:design_file name="rtl\board\ddr3_example_top.v" version="default" library="default" />
+    <efx:design_file name="rtl\board\ti486_board_core.sv" version="default" library="default" />
+    <efx:design_file name="rtl\board\ti486_keyboard.sv" version="default" library="default" />
+    <efx:design_file name="rtl\board\ti486_mouse.sv" version="default" library="default" />
+    <efx:design_file name="rtl\ao486\ti486_soc_all.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\axi4_bus_ctl\axi4_bus_ctl.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\common\efx_fifo_v2.3\efx_fifo_wrapper.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\ddr3_top.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\lb2_axi_clk.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\local_bus_ctl\local_bus_ctl.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\memory_bus_ctl\memory_bus_ctl.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\phy_ctl\ddr_calibration_ini.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\phy_ctl\ddr_mpr_rdlvl.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\phy_ctl\ddr_phy_if.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\phy_ctl\ddr_phy_rdlvl_dqs.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\phy_ctl\ddr_phy_wrcal.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\phy_ctl\ddr_phy_wrlvl.v" version="default" library="default" />
+    <efx:design_file name="rtl\ddr3\phy_ctl\phy_ctl.v" version="default" library="default" />
+    <efx:design_file name="rtl\mem\ddr3_axi_arbiter.sv" version="default" library="default" />
+    <efx:design_file name="rtl\hdmi\hdmi.sv" version="default" library="default" />
+    <efx:design_file name="rtl\hdmi\packet_assembler.sv" version="default" library="default" />
+    <efx:design_file name="rtl\hdmi\packet_picker.sv" version="default" library="default" />
+    <efx:design_file name="rtl\hdmi\tmds_channel.sv" version="default" library="default" />
+    <efx:design_file name="rtl\hdmi\audio_clock_regeneration_packet.sv" version="default" library="default" />
+    <efx:design_file name="rtl\hdmi\audio_info_frame.sv" version="default" library="default" />
+    <efx:design_file name="rtl\hdmi\audio_sample_packet.sv" version="default" library="default" />
+    <efx:design_file name="rtl\hdmi\auxiliary_video_information_info_frame.sv" version="default" library="default" />
+    <efx:design_file name="rtl\hdmi\source_product_description_info_frame.sv" version="default" library="default" />
+    <efx:design_file name="rtl\video\vga_fb_ddr.sv" version="default" library="default" />
+    <efx:design_file name="rtl\loader\lvds_nibble_capture.v" version="default" library="default" />
+    <efx:design_file name="rtl\loader\loader_uart.v" version="default" library="default" />
+    <efx:design_file name="rtl\loader\tf_disk.sv" version="default" library="default" />
+  </efx:design_info>
+  <efx:interface_info><efx:default_peri_file name="ddr_demo_ti60.peri.xml" /><efx:peri_file name="ddr_demo_ti60.peri.xml" /></efx:interface_info>
+  <efx:constraint_info><efx:sdc_file name="ddr3.sdc" /><efx:inter_file name="" /></efx:constraint_info>
+  <efx:sim_info /><efx:misc_info /><efx:ooc_info /><efx:ip_info />
+  <efx:synthesis tool_name="efx_map"><efx:param name="hdl-compile-unit" value="1" value_type="e_option" /><efx:param name="work_dir" value="work_syn" value_type="e_string" /><efx:param name="mode" value="speed" value_type="e_option" /><efx:param name="max_threads" value="2" value_type="e_integer" /></efx:synthesis>
+  <efx:place_and_route tool_name="efx_pnr"><efx:param name="work_dir" value="work_pnr" value_type="e_string" /><efx:param name="optimization_level" value="TIMING_2" value_type="e_option" /><efx:param name="beneficial_skew" value="on" value_type="e_bool" /><efx:param name="max_threads" value="1" value_type="e_integer" /></efx:place_and_route>
+  <efx:bitstream_generation tool_name="efx_pgm">
+    <efx:param name="mode" value="active" value_type="e_option" />
+    <efx:param name="width" value="1" value_type="e_option" />
+    <efx:param name="enable_roms" value="smart" value_type="e_option" />
+    <efx:param name="spi_low_power_mode" value="on" value_type="e_bool" />
+    <efx:param name="io_weak_pullup" value="on" value_type="e_bool" />
+    <efx:param name="oscillator_clock_divider" value="DIV8" value_type="e_option" />
+    <efx:param name="bitstream_compression" value="on" value_type="e_bool" />
+    <efx:param name="enable_external_master_clock" value="off" value_type="e_bool" />
+    <efx:param name="active_capture_clk_edge" value="negedge" value_type="e_option" />
+    <efx:param name="jtag_usercode" value="0xFFFFFFFF" value_type="e_string" />
+    <efx:param name="release_tri_then_reset" value="on" value_type="e_bool" />
+    <efx:param name="activate_tri_then_reset" value="on" value_type="e_bool" />
+    <efx:param name="four_byte_addressing" value="off" value_type="e_bool" />
+    <efx:param name="generate_bit" value="on" value_type="e_bool" />
+    <efx:param name="generate_bitbin" value="off" value_type="e_bool" />
+    <efx:param name="generate_hex" value="on" value_type="e_bool" />
+    <efx:param name="generate_hexbin" value="off" value_type="e_bool" />
+    <efx:param name="cold_boot" value="off" value_type="e_bool" />
+    <efx:param name="cascade" value="off" value_type="e_option" />
+  </efx:bitstream_generation>
+</efx:project>
